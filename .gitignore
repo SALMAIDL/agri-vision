@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Projet agri-vision
+PlantVillage-Dataset/
+PlantDoc-Dataset/
+mes_photos/
+mlruns/
+mlflow.db
+*.pt
+*.zip
