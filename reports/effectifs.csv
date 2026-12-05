@@ -1,0 +1,16 @@
+label,test,train,val
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,76,357,80
+Corn_(maize)___Common_rust_,180,832,180
+Corn_(maize)___Northern_Leaf_Blight,150,690,145
+Grape___Black_rot,192,808,180
+Grape___healthy,60,303,60
+Potato___Early_blight,144,720,136
+Potato___Late_blight,156,680,164
+Tomato___Bacterial_spot,308,1471,348
+Tomato___Early_blight,144,729,127
+Tomato___Late_blight,272,1344,293
+Tomato___Leaf_Mold,144,688,120
+Tomato___Septoria_leaf_spot,261,1249,261
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,875,3700,782
+Tomato___Tomato_mosaic_virus,52,266,55
+Tomato___healthy,229,1141,221
