@@ -1,0 +1,20 @@
+path,label,raison
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/%2320+Bacterial+Spot+and+Speck.jpg,Tomato___Bacterial_spot,texte ou montage
+PlantDoc-Dataset/test/Tomato Early blight leaf/039b47d574bc4bb8a14259a1cd96a741.jpg,Tomato___Early_blight,"texte ou montage, deux maladies"
+PlantDoc-Dataset/test/Tomato mold leaf/BIGSD.jpg,Tomato___Leaf_Mold,"texte ou montage, pas de feuille exploitable"
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/0.jpg,Tomato___Septoria_leaf_spot,texte ou montage
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/page_2.jpg,Tomato___Tomato_mosaic_virus,"montage avec texte, autres plantes"
+PlantDoc-Dataset/test/Tomato leaf yellow virus/tylcv-seminar-1-638.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,diapositive avec texte
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/Tomato-Mosaic-1wdr2jx-300x225.jpg,Tomato___Tomato_mosaic_virus,illisible
+PlantDoc-Dataset/train/Corn Gray leaf spot/GetFile.aspx?guid=fb78e057-33b3-4901-b836-e08e45889f6f.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,montage de plusieurs maladies
+PlantDoc-Dataset/train/Corn rust leaf/Corn-Rusts-wKBishop-story-622x467.jpg,Corn_(maize)___Common_rust_,montage de deux maladies
+PlantDoc-Dataset/train/Corn leaf blight/Corn+Blight+1970+Fungus%3A+Southern+Corn+Leaf+Blight.jpg,Corn_(maize)___Northern_Leaf_Blight,diapositive avec texte
+PlantDoc-Dataset/train/Corn leaf blight/Risk+factors+for+Goss%E2%80%99s+wilt+and+leaf+blight+Percent+surface+residue.jpg,Corn_(maize)___Northern_Leaf_Blight,"diapositive avec texte, autre maladie citee"
+PlantDoc-Dataset/train/Tomato leaf bacterial spot/a3fb24f84fe70e5d37352d13106531d6.jpg,Tomato___Bacterial_spot,diapositive avec texte
+PlantDoc-Dataset/train/Tomato leaf bacterial spot/bacterial-spot-of-tomato-6-638.jpg,Tomato___Bacterial_spot,diapositive avec texte
+PlantDoc-Dataset/train/Tomato leaf bacterial spot/bacterial-spot-of-tomato-7-638.jpg,Tomato___Bacterial_spot,diapositive avec texte
+PlantDoc-Dataset/train/Tomato Septoria leaf spot/3-septoria-leaf-blight-n.jpg,Tomato___Septoria_leaf_spot,diapositive avec texte
+PlantDoc-Dataset/train/Tomato Early blight leaf/tomato_blight_early.jpg,Tomato___Early_blight,dessin
+PlantDoc-Dataset/train/Tomato leaf yellow virus/tomato-yellow-leaf-curl-virus-pdf-78kb.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,montage avec texte
+PlantDoc-Dataset/train/Tomato leaf/9bfac1dea7f401e3b379dab33f535bb4.jpg,Tomato___healthy,montage en grille
+PlantDoc-Dataset/train/Corn Gray leaf spot/FJ_010_F17220_B00010.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,montage de plusieurs maladies
