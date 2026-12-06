@@ -1,2 +1,0 @@
-accuracy=0.9932
-f1_macro=0.9906
