@@ -35,5 +35,9 @@ Durée d'entraînement : fine-tuning environ 18 minutes, baseline environ 1,5 mi
 
 ### Résultats sur le test
 
-- Baseline : exactitude 0,976, F1 macro 0,968
-- Fine-tuning : exactitude 0,993, F1 macro 0,991
+Intervalle de confiance à 95 % : bootstrap par groupe (colonne group de splits.csv), 1 000 tirages, graine 42.
+
+- Baseline : exactitude 0,976 [0,970 ; 0,982], F1 macro 0,967 [0,959 ; 0,975]
+- Fine-tuning : exactitude 0,993 [0,990 ; 0,996], F1 macro 0,991 [0,986 ; 0,995]
+
+Les intervalles des deux modèles ne se chevauchent pas. Cet intervalle mesure l'incertitude liée au choix des images de test, pas celle liée à l'entraînement.
