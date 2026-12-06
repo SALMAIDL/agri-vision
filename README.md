@@ -1,5 +1,5 @@
 # agri-vision
-## Entraînement (personne 3)
+## Entraînement
 
 Modèle : EfficientNet-B0 pré-entraîné, 15 classes PlantVillage.
 
