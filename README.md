@@ -41,3 +41,28 @@ Intervalle de confiance à 95 % : bootstrap par groupe (colonne group de splits.
 - Fine-tuning : exactitude 0,993 [0,990 ; 0,996], F1 macro 0,991 [0,986 ; 0,995]
 
 Les intervalles des deux modèles ne se chevauchent pas. Cet intervalle mesure l'incertitude liée au choix des images de test, pas celle liée à l'entraînement.
+
+### Analyse des erreurs du fine-tuning (test)
+
+Sur 3 243 images de test, 22 sont mal classées.
+
+Classes les plus difficiles :
+
+| Classe | Mesure | Valeur | Images de test |
+|---|---|---|---|
+| Corn Cercospora leaf spot | rappel | 0,908 | 76 |
+| Corn Northern Leaf Blight | précision | 0,949 | 150 |
+| Tomato Septoria leaf spot | précision | 0,967 | 261 |
+
+Confusions les plus fréquentes :
+
+| Vraie classe | Classe prédite | Nombre |
+|---|---|---|
+| Corn Cercospora leaf spot | Corn Northern Leaf Blight | 7 |
+| Tomato Bacterial spot | Tomato Septoria leaf spot | 4 |
+| Potato Early blight | Tomato Septoria leaf spot | 2 |
+| Tomato Early blight | Tomato Late blight | 2 |
+| Tomato Bacterial spot | Tomato Yellow Leaf Curl Virus | 2 |
+| Tomato Early blight | Tomato Septoria leaf spot | 2 |
+
+Les autres confusions concernent 1 image chacune. Un tiers des erreurs vient d'une seule confusion (Cercospora prise pour Northern Leaf Blight sur le maïs). Ce sont de petits effectifs : les scores des petites classes varient vite avec quelques images. Ces observations sont à confirmer avec la matrice de confusion de la personne 4.
