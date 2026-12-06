@@ -229,3 +229,6 @@ mlruns/
 mlflow.db
 *.pt
 *.zip
+# Evaluation de test (predictions inventees)
+preds_fake.csv
+essai/
