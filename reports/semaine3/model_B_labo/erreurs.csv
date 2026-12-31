@@ -1,0 +1,331 @@
+path,y_true,y_pred,confidence
+raw/color/Tomato___Early_blight/da84925b-554a-465d-bdb2-91851f77d5ce___RS_Erly.B 9420.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.9978171586990356
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/2162861c-60d9-4831-b922-362d70a47b92___RS_GLSp 4554.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.996565878391266
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a23ba9aa-4f37-4d07-b4ef-396fcaf6514d___RS_GLSp 4553.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9954060316085817
+raw/color/Corn_(maize)___Northern_Leaf_Blight/3ddba6ba-0467-45e1-b3d7-24b97ee2c767___RS_NLB 3720.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.9936422109603882
+raw/color/Potato___Early_blight/74316ef6-7cce-4ed9-8fbf-9bf42d14657c___RS_Early.B 7352.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.992645263671875
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/2174d811-b088-4b31-8088-1738630b94d4___RS_GLSp 4467.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9907498955726624
+raw/color/Corn_(maize)___Northern_Leaf_Blight/f06ca1ec-25c8-4d0f-ae7c-6bb0ffb7e0b0___RS_NLB 3584.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.9898481965065002
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/bb7244cb-5a7e-4446-85e0-f9b7db6d197d___RS_GLSp 7295.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9882182478904724
+raw/color/Tomato___Late_blight/589aa880-2e56-4025-b997-6c495644302a___GHLB Leaf 2.1 Day 6.JPG,Tomato___Late_blight,Tomato___Bacterial_spot,0.9874010682106018
+raw/color/Tomato___Early_blight/7984dac1-acc8-466a-bbee-7377ea702462___RS_Erly.B 8386.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.9865002036094666
+raw/color/Potato___Early_blight/e50bd734-03b9-479b-9ca0-48ef217a2c59___RS_Early.B 7976.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.9860424399375916
+raw/color/Tomato___Early_blight/00c5c908-fc25-4710-a109-db143da23112___RS_Erly.B 7778.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.984927773475647
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/57e4abec-e203-4574-85f8-bc321b0e0ac3___RS_GLSp 4662.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9847508668899536
+raw/color/Tomato___Early_blight/9f496d43-f56d-4afa-99d9-7ac5fc9d9966___RS_Erly.B 9419.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.9816486835479736
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/d1f96a7c-c108-45a4-82f6-ffe84b0d081f___RS_GLSp 9304.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9775794148445128
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/60360241-19f0-4773-9eca-4ca26fcf49b4___RS_GLSp 4394.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9764476418495178
+raw/color/Potato___Early_blight/13ddd965-db42-4392-9798-fe0ba5ad7928___RS_Early.B 7631.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.9760303497314452
+raw/color/Tomato___Early_blight/6043e8e3-0ab2-4b30-b125-e2a26123b487___RS_Erly.B 8307.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.9683448672294616
+raw/color/Tomato___Bacterial_spot/8aa16ab8-dd90-4293-a577-88006fd26365___GCREC_Bact.Sp 3712.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.9640320539474488
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/f7ece943-7833-4a22-bb40-9644311794fd___RS_GLSp 4635.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9631147384643556
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/89db4731-dd79-48cc-a1d8-0ef44165e613___RS_GLSp 4564.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9611520171165466
+raw/color/Tomato___Early_blight/0d5f65a3-b32f-4565-b63a-c6da73c1322b___RS_Erly.B 8310.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.960892379283905
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/02e6c80d-c86f-44ca-9d4c-4b100f92a839___RS_GLSp 4631.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9582393169403076
+raw/color/Tomato___Early_blight/a5c26ace-e91d-4afc-a958-eee6bbe7aed2___RS_Erly.B 6361.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.9566195011138916
+raw/color/Corn_(maize)___Northern_Leaf_Blight/59bc212e-6b39-4712-b9c9-6edc3fa3e05f___RS_NLB 3604 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.9562020897865297
+raw/color/Tomato___healthy/3df51cfe-b583-40ae-a2d5-d4928a8a763f___RS_HL 9765.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.9480962753295898
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/3e5705e7-401a-4327-9d07-3b5a54ce5b38___RS_GLSp 4459.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.947482168674469
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/f182e161-ba75-4231-9b52-fa148f5794be___RS_GLSp 4692.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9449782967567444
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/cf1a5200-6ba7-4b6f-af28-969e47db1c7e___RS_GLSp 4660.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9447571039199828
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/be702c5c-99be-4d1e-a16d-89995cb141dc___RS_GLSp 9293.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9445374608039856
+raw/color/Tomato___Late_blight/e5b50c59-e517-4dcc-8887-8bd2ca748329___GHLB2ES Leaf 142.jpg,Tomato___Late_blight,Tomato___healthy,0.9388006329536438
+raw/color/Potato___Late_blight/889b0741-2110-47a9-a2d2-90194e5d7676___RS_LB 4787.JPG,Potato___Late_blight,Potato___Early_blight,0.9386767745018004
+raw/color/Tomato___Bacterial_spot/a302713e-7881-418b-99af-7e4cae814f79___GCREC_Bact.Sp 3536.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.938318967819214
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ef8386a2-a2ca-4571-8880-5eaf3c073725___RS_GLSp 4641.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.934276282787323
+raw/color/Tomato___Bacterial_spot/f3973c52-56d8-49e7-aded-746189374eb8___GCREC_Bact.Sp 3242.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.9332175850868224
+raw/color/Tomato___Leaf_Mold/86e29af1-d73d-4403-b436-247705413f6d___Crnl_L.Mold 6599.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.9294073581695556
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ff619f22-b7a3-422f-a410-6c7b244738f2___RS_GLSp 4615.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9288906455039978
+raw/color/Potato___Early_blight/d06681cc-3ed1-4af2-ae40-2597eaea3dd4___RS_Early.B 8691.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.9282493591308594
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/bbde9366-ec3c-4354-815b-5b95b6cdb676___RS_GLSp 4481.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9282364249229432
+raw/color/Tomato___Early_blight/752de1b6-d4be-4741-9812-3681c6bd4b40___RS_Erly.B 8308.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.927143096923828
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/d007f0d4-30a4-4d9c-b193-09cef70b547b___RS_GLSp 4617 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.926163136959076
+raw/color/Tomato___Early_blight/2b5bebdd-3af4-41ca-b206-efc1a141e71d___RS_Erly.B 6363.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.925257682800293
+raw/color/Tomato___Bacterial_spot/21833eb1-b84e-4471-816b-166e575ed0e7___GCREC_Bact.Sp 3244.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.9247329831123352
+raw/color/Potato___Early_blight/5fd6c76a-1e89-4991-9991-2b61670d5175___RS_Early.B 8208.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.9231518507003784
+raw/color/Tomato___Bacterial_spot/81e8620d-1331-48b7-8952-9a7ca2378faa___GCREC_Bact.Sp 3698.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.9225799441337584
+raw/color/Tomato___healthy/fad75ca9-7035-4045-b3d3-475b558d49ba___RS_HL 0010.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.922501504421234
+raw/color/Tomato___Late_blight/a01034d4-69a1-4a6f-b05a-9561acba2ff2___GHLB2 Leaf 9057.JPG,Tomato___Late_blight,Tomato___healthy,0.920218586921692
+raw/color/Tomato___Early_blight/eea79799-a869-4a1f-bfa2-5c85a27716ae___RS_Erly.B 8391.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.9180028438568116
+raw/color/Tomato___Early_blight/347120f8-e92d-43f7-9ace-196890cec04d___RS_Erly.B 9421.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.9150846004486084
+raw/color/Corn_(maize)___Northern_Leaf_Blight/add115ab-8070-4694-9aa7-6113253da96e___RS_NLB 3706.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.9137173891067504
+raw/color/Potato___Early_blight/a38df468-bb4a-4bb3-9ee9-a2dffae718e9___RS_Early.B 8690.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.9135705828666688
+raw/color/Potato___Late_blight/1f440bb7-e35d-4bc9-a807-81dac78c54b8___RS_LB 2727.JPG,Potato___Late_blight,Potato___Early_blight,0.9122717380523682
+raw/color/Corn_(maize)___Northern_Leaf_Blight/a41e31a6-c07f-43d0-8b62-c7aae76262e6___RS_NLB 3951.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.9084482789039612
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/eec6cfb3-3856-4d30-a800-1dc0a1a11f13___UF.GRC_YLCV_Lab 08537.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.9079709053039552
+raw/color/Tomato___Leaf_Mold/bca2a85b-7b2a-42b5-9b7d-cba2a6bc9a70___Crnl_L.Mold 7003.JPG,Tomato___Leaf_Mold,Tomato___Bacterial_spot,0.9019890427589417
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/e2199152-0f4e-44bf-8edd-4c4392494b8b___RS_GLSp 4578.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8995476961135864
+raw/color/Potato___Late_blight/304b3fa0-f0cb-41b5-b835-9bd13773150a___RS_LB 4696.JPG,Potato___Late_blight,Potato___Early_blight,0.8968168497085571
+raw/color/Tomato___Early_blight/ee18e688-a12c-45aa-bd18-74df670c71bb___RS_Erly.B 7776.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.8944228887557983
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/05f92471-3cd4-441b-af21-1a02304d0b6c___RS_GLSp 7315.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8935850262641907
+raw/color/Tomato___Early_blight/29fb6588-a368-4143-9cdd-8a131f0d50f4___RS_Erly.B 7779.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.8911734819412231
+raw/color/Potato___Early_blight/904dba96-8ff1-45e2-af16-9c9cc5865c32___RS_Early.B 7349.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.8904274106025696
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/7c479d6b-0f9a-4646-8337-445b76d2959e___RS_GLSp 9349.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8900341391563416
+raw/color/Corn_(maize)___Northern_Leaf_Blight/d612943e-54f2-435d-ade7-973c02e234e9___RS_NLB 4026.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.8888585567474365
+raw/color/Tomato___Early_blight/d4a47a64-0c10-4a43-8712-4eee11c8cf1b___RS_Erly.B 9524.JPG,Tomato___Early_blight,Tomato___Late_blight,0.8888111710548401
+raw/color/Tomato___Bacterial_spot/5512c9ea-9177-4860-8035-c4f8b2025693___GCREC_Bact.Sp 5651.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.8886836767196655
+raw/color/Potato___Early_blight/f2e7be26-b7d3-4e99-8630-8b1650192b02___RS_Early.B 7275.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.8882544040679932
+raw/color/Tomato___Leaf_Mold/f12a4cdc-3c47-4f22-9f03-188015dedb07___Crnl_L.Mold 8913.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.8868690729141235
+raw/color/Tomato___Early_blight/32e59188-5c46-4369-8991-5acfa253263b___RS_Erly.B 7781.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.8843696713447571
+raw/color/Tomato___Leaf_Mold/167ce5ce-ef32-4544-a7aa-d05d315ef61a___Crnl_L.Mold 9113.JPG,Tomato___Leaf_Mold,Tomato___Late_blight,0.8810963034629822
+raw/color/Tomato___Bacterial_spot/f4f56f28-479b-4e71-afb2-210e668a411e___GCREC_Bact.Sp 3537.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.8779684901237488
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a401fce7-28ad-4d2f-bf98-3ef87ae65ba5___RS_GLSp 4614.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8765047788619995
+raw/color/Potato___Early_blight/92757a8e-b68a-45b3-9d70-0281c8ea90ca___RS_Early.B 7199.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.8733336329460144
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/9103b8e5-919c-4d08-a282-25176874769c___RS_GLSp 4653.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8700678944587708
+raw/color/Tomato___Leaf_Mold/d0049080-d379-4a5c-9407-1073f4d3ce3f___Crnl_L.Mold 8642.JPG,Tomato___Leaf_Mold,Tomato___Late_blight,0.8695034980773926
+raw/color/Potato___Late_blight/ae20cc4e-fe37-48f0-9566-2d2efc5afd38___RS_LB 4290.JPG,Potato___Late_blight,Potato___Early_blight,0.8693739771842957
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/295e2145-800f-4c3c-9728-e45b1cd8e113___RS_GLSp 4316.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8676126003265381
+raw/color/Potato___Late_blight/b2492a9e-c038-48a7-8524-8f0aca7dc870___RS_LB 4291.JPG,Potato___Late_blight,Tomato___Septoria_leaf_spot,0.8667063117027283
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/9d3711f5-7b4a-4d56-8455-f092daf27a01___RS_GLSp 4306.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8649422526359558
+raw/color/Tomato___Early_blight/1e503089-ae6a-4340-8c3c-f44cbaa6cf6f___RS_Erly.B 8264.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.8641582727432251
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/a593a2fb-75d0-434e-ad4e-b9272d7b4652___RS_GLSp 4585.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8561964631080627
+raw/color/Tomato___Early_blight/3a8ed6b0-1566-4ab1-b0e2-6a670dfca65a___RS_Erly.B 7653.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.853694498538971
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/850945f0-128d-4e93-a2f9-d5e79bd0068c___RS_GLSp 4308.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8529543280601501
+raw/color/Tomato___Early_blight/66eef337-720e-4166-a1d0-a9d3ce7f96f3___RS_Erly.B 6422.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.8480585217475891
+raw/color/Tomato___Early_blight/5688c1fd-cd1f-4fb5-9e0b-d12c0c095023___RS_Erly.B 9511.JPG,Tomato___Early_blight,Tomato___Late_blight,0.8463581800460815
+raw/color/Tomato___Early_blight/32f37240-9abc-4a4d-8c62-37ee3e89d0b6___RS_Erly.B 6424.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.846124529838562
+raw/color/Tomato___Leaf_Mold/81ae49b5-40e6-41ac-add6-470a7b108f5b___Crnl_L.Mold 8794.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.8456668257713318
+raw/color/Tomato___Leaf_Mold/076334e5-f0a2-4f7a-b936-02a89ddd0cf5___Crnl_L.Mold 8857.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.8451182246208191
+raw/color/Potato___Early_blight/811eba3a-112e-43dd-8b22-57f3cde4c504___RS_Early.B 7983.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.8432375192642212
+raw/color/Tomato___Bacterial_spot/7bd0f0c4-082e-4da4-ade1-a1d79637949c___GCREC_Bact.Sp 3664.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.8376473784446716
+raw/color/Tomato___Early_blight/b2b63d7c-d8f7-44ff-b53e-6214ddbed5d9___RS_Erly.B 9509.JPG,Tomato___Early_blight,Tomato___Late_blight,0.826805055141449
+raw/color/Tomato___Bacterial_spot/9db76d87-45bd-4843-a9b8-8f10a85a302c___GCREC_Bact.Sp 3714.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.8230382204055786
+raw/color/Tomato___Leaf_Mold/080ae890-cc9c-487e-94a2-f3bcc7decb32___Crnl_L.Mold 7043.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.8224589228630066
+raw/color/Tomato___Bacterial_spot/b39d9edd-bcee-456c-b078-e3e286171114___GCREC_Bact.Sp 3656.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.8177924156188965
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/d58e8f58-8a71-4d49-a183-5026f861be1b___RS_GLSp 4563.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8118942975997925
+raw/color/Tomato___Leaf_Mold/f20ed4bc-ca80-440c-b254-95d0a1953da8___Crnl_L.Mold 8792.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.8114802241325378
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/22a04678-7f86-4854-b8d6-4c2a54dca6bc___RS_GLSp 4322.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.8098434805870056
+raw/color/Tomato___Early_blight/394ebb8a-49b8-4122-bd81-f3c862491db9___RS_Erly.B 7513.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.8030188679695129
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/45050d34-41a0-498d-8d37-10b919df9db7___UF.GRC_YLCV_Lab 02356.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.8016950488090515
+raw/color/Tomato___Bacterial_spot/c50367a9-b3f6-46aa-91ab-9ff18c6a5ab5___GCREC_Bact.Sp 5939.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.8001514077186584
+raw/color/Tomato___Early_blight/d7e11d88-60e8-41d3-a840-2ad9bab04fe2___RS_Erly.B 6355.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.7997360229492188
+raw/color/Tomato___Bacterial_spot/e65ea8c4-01ff-42ff-8666-1dc4958b37da___GCREC_Bact.Sp 5653.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.7919989228248596
+raw/color/Tomato___Leaf_Mold/8f917e44-0e93-4d5a-9274-6be0fc201f31___Crnl_L.Mold 6770.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.7914645075798035
+raw/color/Tomato___Late_blight/26c09416-7271-4262-9ddc-fb741bedce05___GHLB2 Leaf 97.1.JPG,Tomato___Late_blight,Tomato___healthy,0.7913626432418823
+raw/color/Potato___Early_blight/e9643c88-239f-4587-8093-3b96eb3723f4___RS_Early.B 7353.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.7905188798904419
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/7af63d97-0ed4-489a-a5a0-fa2d416523af___UF.GRC_YLCV_Lab 08536.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.787745475769043
+raw/color/Tomato___healthy/188107b9-d61f-4084-94da-4d5f8d9eedc1___RS_HL 0553.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.7869547605514526
+raw/color/Tomato___Bacterial_spot/39585b95-2167-4dac-9993-f75aac8d38bc___GCREC_Bact.Sp 3538.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.7809673547744751
+raw/color/Tomato___Early_blight/2efd143b-619d-455d-9b16-95536cad01e3___RS_Erly.B 7780.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.780113935470581
+raw/color/Tomato___Late_blight/6395653e-67bb-45ae-97cb-9adf19a9ae62___GHLB_PS Leaf 16 Day 8.jpg,Tomato___Late_blight,Tomato___Leaf_Mold,0.7800531387329102
+raw/color/Potato___Early_blight/fe772b3d-351c-4d18-9dcb-26feb90afa0d___RS_Early.B 7456.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.7786874771118164
+raw/color/Corn_(maize)___Northern_Leaf_Blight/6728afe3-9ab4-4235-b7e3-5b9ee80b6675___RS_NLB 3605.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.7763159871101379
+raw/color/Tomato___Early_blight/552787d3-3937-4ee5-9824-6b78e90e5cbb___RS_Erly.B 7510.JPG,Tomato___Early_blight,Tomato___Late_blight,0.7749893069267273
+raw/color/Tomato___Early_blight/9b16a9a4-c99b-4027-a301-4a8969761746___RS_Erly.B 7428.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.7739413380622864
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/966ea8fb-bc23-4161-810b-8c2251c6a1cc___RS_GLSp 4474.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.7728366255760193
+raw/color/Tomato___Early_blight/121e9cbe-77d2-43ca-8e04-17a556a1c2b2___RS_Erly.B 7512.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.7698615193367004
+raw/color/Tomato___Early_blight/0012b9d2-2130-4a06-a834-b1f3af34f57e___RS_Erly.B 8389.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.7686750292778015
+raw/color/Potato___Late_blight/a10d340a-b35c-4310-be59-caa58bb0d500___RS_LB 5154.JPG,Potato___Late_blight,Potato___Early_blight,0.7657666802406311
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/05daf90f-9100-499f-a4aa-ebc5dfc20adf___RS_GLSp 7335.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.7604747414588928
+raw/color/Tomato___Early_blight/e6645f63-afc8-416a-a4cb-0f5c719476ae___RS_Erly.B 6419.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.7593678832054138
+raw/color/Potato___Late_blight/d4463dcb-ae91-4329-8c6d-6da1eecbaaac___RS_LB 2788.JPG,Potato___Late_blight,Tomato___Late_blight,0.7591930627822876
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/0848359b-471c-4cb9-a368-879fe6c1483b___UF.GRC_YLCV_Lab 01646.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.7587119936943054
+raw/color/Corn_(maize)___Northern_Leaf_Blight/5e1b2b72-fe1d-4bf2-a5ed-b3a013ffabe9___RS_NLB 3696.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.7586619853973389
+raw/color/Tomato___healthy/e0987875-8fe2-49ee-8f01-e29281c3d790___RS_HL 0239.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.7583128213882446
+raw/color/Tomato___Leaf_Mold/220cb426-88be-48c1-bcbf-a776e5659930___Crnl_L.Mold 8714.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.7580239176750183
+raw/color/Tomato___Bacterial_spot/81f185f5-2b41-4942-9e84-68886b771aa4___GCREC_Bact.Sp 3535.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.7550775408744812
+raw/color/Tomato___Late_blight/31ba9bec-b1f2-49ee-b531-df197dc83ac5___GHLB2 Leaf 116.JPG,Tomato___Late_blight,Potato___Early_blight,0.7545527219772339
+raw/color/Tomato___Early_blight/0cd1ebaf-3975-4749-b625-50b7b0751c36___RS_Erly.B 7508.JPG,Tomato___Early_blight,Tomato___Tomato_mosaic_virus,0.7529624104499817
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/b50e4d92-099f-4213-b5b8-0f76afa10124___RS_GLSp 4675.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.7505907416343689
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/7de5b383-fd9a-4e17-9b9f-36bd3bf523e4___UF.GRC_YLCV_Lab 08451.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.7490004897117615
+raw/color/Tomato___Early_blight/f459c3ee-91f9-42e4-8a61-8c2b6ba9a435___RS_Erly.B 9522.JPG,Tomato___Early_blight,Tomato___Late_blight,0.7478703856468201
+raw/color/Tomato___Early_blight/5bd6338a-0f10-457b-a7bd-69f2ee7c6504___RS_Erly.B 9534.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.7473854422569275
+raw/color/Potato___Late_blight/10f41035-20e2-4037-96b6-474ce343d6c2___RS_LB 2725.JPG,Potato___Late_blight,Potato___Early_blight,0.7465338110923767
+raw/color/Tomato___Early_blight/21ad39db-c205-4220-a7e6-566042e70007___RS_Erly.B 7633.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.742908239364624
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/b73cddeb-5b44-404b-9ca5-6f5397f3d518___RS_GLSp 4400.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.7374376058578491
+raw/color/Tomato___Early_blight/4ee9cff7-9693-4d51-821b-da31e5df240c___RS_Erly.B 7427.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.7370368838310242
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/1d284bff-229f-4fb3-89c6-afdaff9e6f3e___UF.GRC_YLCV_Lab 08577.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.7345724701881409
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/743f6b65-92df-4809-ad64-ea3cf64ccffb___UF.GRC_YLCV_Lab 03074.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.7310839891433716
+raw/color/Tomato___Late_blight/2ab0515e-1f93-4c3b-991a-6cf131661c22___GHLB2 Leaf 8629.JPG,Tomato___Late_blight,Tomato___healthy,0.7292733192443848
+raw/color/Corn_(maize)___Northern_Leaf_Blight/6c8c49d0-1730-4829-aa21-ccff3079881e___RS_NLB 3540.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.7285997867584229
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/719de1a2-172b-44fd-855c-6fa8df27e5bf___RS_GLSp 4652 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.726823627948761
+raw/color/Tomato___Late_blight/ecfdf723-18dd-46d5-9d22-a54289e9d765___GHLB_PS Leaf 31 Day 12.jpg,Tomato___Late_blight,Tomato___Leaf_Mold,0.723807692527771
+raw/color/Tomato___Bacterial_spot/82aa438d-e17c-4756-8464-59d8c49497e9___GCREC_Bact.Sp 3245.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.7212666273117065
+raw/color/Potato___Early_blight/20421747-c083-48a1-aed5-b1097ae50491___RS_Early.B 8203.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.7192218899726868
+raw/color/Tomato___Leaf_Mold/760c9629-46ea-41dc-8a59-5ddff5352e86___Crnl_L.Mold 8635.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.7142757177352905
+raw/color/Tomato___Leaf_Mold/18222964-4786-49a0-b865-9c8dce3621f3___Crnl_L.Mold 7046.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.7126718163490295
+raw/color/Corn_(maize)___Northern_Leaf_Blight/6779fd7c-58f3-4f20-bf7e-3f80596f61c3___RS_NLB 3622.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.710707426071167
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/e415586a-efd4-402a-90dc-5a417ba95313___RS_GLSp 4448.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.7083869576454163
+raw/color/Tomato___Bacterial_spot/be344c1c-8799-4065-bd7a-d94dd7873520___GCREC_Bact.Sp 6214.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.7081848382949829
+raw/color/Potato___Late_blight/1cd0b065-e637-4307-9e0a-9c20dc44cc59___RS_LB 4784.JPG,Potato___Late_blight,Potato___Early_blight,0.7060800790786743
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/508c5c7c-8f90-4703-b9a2-3a109acfae83___UF.GRC_YLCV_Lab 08512.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.7056393623352051
+raw/color/Potato___Early_blight/a3fe02f0-6d49-4e9a-ba9a-ac26e8b65ca9___RS_Early.B 7560.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.7055529952049255
+raw/color/Potato___Late_blight/5a2996c9-ed8f-4c8d-bab3-b68a833b7811___RS_LB 4786.JPG,Potato___Late_blight,Potato___Early_blight,0.7010316848754883
+raw/color/Tomato___Early_blight/25430871-a740-4dd8-a836-bf2d52eb233b___RS_Erly.B 6420.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.7004161477088928
+raw/color/Potato___Early_blight/72013507-bfce-4b7a-b56e-f66a94cb4558___RS_Early.B 7930.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.6997513771057129
+raw/color/Potato___Late_blight/939a9a98-cbc9-4b83-bb47-395f26d7fddd___RS_LB 4293.JPG,Potato___Late_blight,Potato___Early_blight,0.6988781690597534
+raw/color/Potato___Early_blight/4be99b40-e269-4c69-8c90-ac75514650af___RS_Early.B 6830.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.6987250447273254
+raw/color/Tomato___Late_blight/aae679f7-4b9b-400a-8d5d-02f1c5f7a050___GHLB2 Leaf 8669.JPG,Tomato___Late_blight,Tomato___healthy,0.6943047046661377
+raw/color/Tomato___Early_blight/f525cb66-09b6-4f96-93dd-d6bc936f5645___RS_Erly.B 7700.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.6915878057479858
+raw/color/Tomato___Early_blight/258e6e39-d791-482c-921d-65048753770a___RS_Erly.B 9422.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.6910520195960999
+raw/color/Tomato___Late_blight/07b42bb5-9f6c-43bc-9bbe-e4b127d84cb6___GHLB Leaf 18.1 Day 8.jpg,Tomato___Late_blight,Tomato___Leaf_Mold,0.690727949142456
+raw/color/Tomato___Late_blight/8dbcc7c8-5845-43e4-867f-b9f7da8a53c3___GHLB2 Leaf 8786.JPG,Tomato___Late_blight,Tomato___healthy,0.6889433264732361
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/283e2340-1c6a-4d67-b40b-64620f95912b___RS_GLSp 4470.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6865567564964294
+raw/color/Tomato___Early_blight/9cb2abac-0c5b-4b49-ad84-d97805de271c___RS_Erly.B 7457.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.6845446228981018
+raw/color/Potato___Early_blight/1ca9e3ba-e029-48bf-b207-e8cb3546f953___RS_Early.B 7978.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.6841341853141785
+raw/color/Tomato___Bacterial_spot/879bb942-2577-425e-8781-9dfb540d98ac___GCREC_Bact.Sp 6072.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.6828450560569763
+raw/color/Tomato___Bacterial_spot/754dfec2-60c1-4848-803c-21ab8471014e___GCREC_Bact.Sp 3212.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.6826470494270325
+raw/color/Tomato___Leaf_Mold/2eeb6fac-5b19-453e-8d2f-76cb490e2f07___Crnl_L.Mold 8796.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.6812707185745239
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/276eaa0e-3c86-4190-8701-fdb5f9148bb1___RS_GLSp 7283.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6798367500305176
+raw/color/Tomato___Early_blight/26e2e7aa-800c-421b-92e8-3e20c5f5757e___RS_Erly.B 7656.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.6779170036315918
+raw/color/Tomato___Bacterial_spot/81581795-ff9e-4e07-9135-e421e03d96e9___GCREC_Bact.Sp 5652.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.6756642460823059
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/95cb3d00-afba-4a91-b397-8e9287ecd12e___RS_GLSp 4584 copy.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6741439700126648
+raw/color/Potato___Late_blight/dd55ba8d-a425-4b06-9996-bbf315d71e6e___RS_LB 2737.JPG,Potato___Late_blight,Tomato___Late_blight,0.6722596287727356
+raw/color/Tomato___Late_blight/6b7f4762-88d6-4e85-8fad-57ca4083ec89___GHLB_PS Leaf 8.1 Day 9.jpg,Tomato___Late_blight,Corn_(maize)___Common_rust_,0.6638274192810059
+raw/color/Tomato___Early_blight/cdb26b0e-04b6-4ccf-855c-d85a106c1f95___RS_Erly.B 8387.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.6636927723884583
+raw/color/Tomato___Early_blight/82b12772-f0ea-4d47-9e1e-8f03bb1c20c5___RS_Erly.B 7429.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.6622118949890137
+raw/color/Tomato___Bacterial_spot/fd98f535-7c9d-497c-8d77-3f12d0dc85bb___GCREC_Bact.Sp 3243.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.6607734560966492
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/659f419d-10c3-42db-9b3a-45565709354c___RS_GLSp 4658.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6595130562782288
+raw/color/Potato___Late_blight/3d4b41e8-18f8-400a-a961-82731c6ac4d5___RS_LB 5157.JPG,Potato___Late_blight,Potato___Early_blight,0.6593188643455505
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/e4be1210-e9dc-44d0-8674-2dc7ecac0acc___RS_GLSp 4659.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6572924256324768
+raw/color/Tomato___Bacterial_spot/a7c50117-d297-469d-8a1c-6ec7a5a6f2df___GCREC_Bact.Sp 5769.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.656796932220459
+raw/color/Tomato___Bacterial_spot/144352ee-0f8d-44cc-9db1-c4f27eb5a00a___GCREC_Bact.Sp 3284.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.6547845005989075
+raw/color/Tomato___Bacterial_spot/7e01f9f5-c290-44a2-a850-82ba038551c9___GCREC_Bact.Sp 3696.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.6528784036636353
+raw/color/Tomato___Bacterial_spot/b433dcf3-c57d-4f5e-9116-5aaeecbaef01___GCREC_Bact.Sp 3715.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.6515978574752808
+raw/color/Tomato___Early_blight/a8d93308-45b8-46e0-b708-02c325d6b027___RS_Erly.B 9535.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.6514258980751038
+raw/color/Potato___Late_blight/b5442887-db0b-4b94-a6f1-18505731a599___RS_LB 4969.JPG,Potato___Late_blight,Potato___Early_blight,0.6492922902107239
+raw/color/Tomato___Early_blight/61f57acc-088f-45e0-b0b5-860120082ae9___RS_Erly.B 7388.JPG,Tomato___Early_blight,Tomato___Late_blight,0.6492167115211487
+raw/color/Tomato___healthy/d38fc068-8503-4868-9c57-8fba55a7892d___RS_HL 0293.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.6475396156311035
+raw/color/Tomato___Late_blight/8c7b818d-de11-4989-8991-48e4234e2ab4___GHLB2 Leaf 116.2.JPG,Tomato___Late_blight,Potato___Early_blight,0.6457564830780029
+raw/color/Corn_(maize)___Northern_Leaf_Blight/b88f09d6-6951-48bc-ac61-ca9cc9e988fa___RS_NLB 0828.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6442416310310364
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/5f34d592-9ebd-4498-955e-bf28944ef9d0___RS_GLSp 9367.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6421930193901062
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/ae1f25a2-402d-4ada-822f-43f0967a566a___RS_GLSp 4324.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.638350248336792
+raw/color/Tomato___Bacterial_spot/1afcd540-c746-4c02-8611-686ec35caaf5___GCREC_Bact.Sp 5654.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.6361496448516846
+raw/color/Tomato___Late_blight/cc182d88-d09a-4caa-948a-91db3007290a___GHLB_PS Leaf 2.1 Day 7.jpg,Tomato___Late_blight,Tomato___healthy,0.6359489560127258
+raw/color/Corn_(maize)___Northern_Leaf_Blight/19b752b4-9c83-48ab-96dc-d6756644680a___RS_NLB 3581.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.6335954070091248
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/fce14144-8f76-43b9-9678-beb2984a56fc___RS_GLSp 4375.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6332253813743591
+raw/color/Potato___Late_blight/3f30c40f-105b-4ce7-a376-d2e6f4681e3b___RS_LB 4921.JPG,Potato___Late_blight,Potato___Early_blight,0.6322877407073975
+raw/color/Tomato___healthy/d9a6af00-1c5a-4299-9bad-b922c8b5c33e___RS_HL 0546.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.6320887804031372
+raw/color/Tomato___Leaf_Mold/6e33ee8d-616a-47f2-8229-d4375c47346c___Crnl_L.Mold 8795.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.6317296624183655
+raw/color/Tomato___healthy/a8fffa7c-14eb-4b8c-8628-7349dd2a4561___RS_HL 9925.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.6241130232810974
+raw/color/Tomato___Late_blight/29587a7b-a64d-4d2e-8fab-d0ec587e8ecd___GHLB2 Leaf 9081.JPG,Tomato___Late_blight,Tomato___healthy,0.621792733669281
+raw/color/Potato___Early_blight/5cb0b99b-2e14-43b3-aa51-51a7ce668793___RS_Early.B 7455.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.6202450394630432
+raw/color/Potato___Early_blight/fa8656fd-03b1-467c-a877-99ce5632d580___RS_Early.B 7630.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.6159573197364807
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/de66a37b-002d-4e21-8f4a-a34976b74892___RS_GLSp 9283.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.6137418150901794
+raw/color/Potato___Late_blight/d3cbf715-a2a3-4024-ac5d-c6ae21a77720___RS_LB 2735.JPG,Potato___Late_blight,Tomato___Late_blight,0.6126503944396973
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/b17b326d-8bb8-4cc7-bff3-183d2cc9a624___RS_GLSp 7280.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Common_rust_,0.6107105612754822
+raw/color/Corn_(maize)___Northern_Leaf_Blight/d675c185-9018-4693-9bb3-d5f325cd0c2c___RS_NLB 3551.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.610576331615448
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/dfd626e4-5f8f-41db-9019-d55b169596d1___UF.GRC_YLCV_Lab 02237.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.6105191111564636
+raw/color/Tomato___Bacterial_spot/e6ec0aa5-a195-4606-a539-cf7c13f62727___GCREC_Bact.Sp 3828.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.6101619005203247
+raw/color/Tomato___Leaf_Mold/4cec5b1e-14d2-4b8f-ab8a-57b68758f30c___Crnl_L.Mold 8715.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.6081801652908325
+raw/color/Tomato___Late_blight/88e2e3f1-defc-4d08-951a-ea6ed654dfe0___GHLB_PS Leaf 8 Day 8.jpg,Tomato___Late_blight,Corn_(maize)___Common_rust_,0.605789065361023
+raw/color/Tomato___Early_blight/fae08468-fe96-4604-9b86-bfe4c4f06999___RS_Erly.B 9530.JPG,Tomato___Early_blight,Tomato___Late_blight,0.602675199508667
+raw/color/Potato___Late_blight/42451eb3-fb45-4b9a-8dd3-c9b9aa3a29c8___RS_LB 4340.JPG,Potato___Late_blight,Potato___Early_blight,0.6022863984107971
+raw/color/Tomato___Leaf_Mold/f519ceb3-e49b-4be9-81fa-20fea299b49e___Crnl_L.Mold 9088.JPG,Tomato___Leaf_Mold,Tomato___Late_blight,0.6017569899559021
+raw/color/Tomato___Leaf_Mold/32902cc7-5db6-4148-8b4e-0d04199edd98___Crnl_L.Mold 6766.JPG,Tomato___Leaf_Mold,Tomato___Tomato_mosaic_virus,0.5999377369880676
+raw/color/Potato___Early_blight/e40b6718-52b6-46a7-970c-5f1b6bae23af___RS_Early.B 8287.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.5992840528488159
+raw/color/Tomato___Early_blight/f8aaa5e3-fe38-4815-8f1d-8ca71db15a8f___RS_Erly.B 7511.JPG,Tomato___Early_blight,Tomato___Late_blight,0.5986779928207397
+raw/color/Tomato___Early_blight/eb94014e-83b7-46a4-9b1a-7cae23876302___RS_Erly.B 7471.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.5976415276527405
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/88228c71-4e2e-4e58-8f57-d6c3f0dc1bb5___YLCV_GCREC 5410.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.596254825592041
+raw/color/Tomato___Bacterial_spot/fb160354-fa8d-4833-8a3a-acd8507dd9de___GCREC_Bact.Sp 3334.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.5939013957977295
+raw/color/Tomato___Early_blight/4fd3f0e7-cdd9-4151-8734-5f0ad1f52614___RS_Erly.B 9564.JPG,Tomato___Early_blight,Tomato___Late_blight,0.5909923315048218
+raw/color/Tomato___Early_blight/983a04ad-2cc6-4d78-9365-a67012b4ffdc___RS_Erly.B 7661.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.5905759930610657
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/4501c229-ae5f-465e-b042-50825a7e640c___UF.GRC_YLCV_Lab 08507.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.589878261089325
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/6f407e70-a20b-4efa-a156-13dd33eaf0ec___UF.GRC_YLCV_Lab 08427.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.5895770788192749
+raw/color/Tomato___healthy/d2faed98-e54a-42d4-8146-784b83c9ef9a___RS_HL 0545.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.5888823866844177
+raw/color/Tomato___Leaf_Mold/50f3f827-c254-4de3-a7d3-0a5d755367fc___Crnl_L.Mold 8733.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.5834180116653442
+raw/color/Tomato___Bacterial_spot/54692b7d-86bd-45db-b3c7-30dc1964a137___GCREC_Bact.Sp 6265.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.5821923613548279
+raw/color/Tomato___Leaf_Mold/986df83a-fa2c-4c3a-8884-d28d04f9cb4e___Crnl_L.Mold 6769.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.5786044001579285
+raw/color/Tomato___Early_blight/6fbefe16-4635-4a03-b245-65594ded39cf___RS_Erly.B 7654.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.5784603953361511
+raw/color/Corn_(maize)___Northern_Leaf_Blight/921bc4df-da29-4371-bbd6-489e87ff3c49___RS_NLB 4133.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.5771366953849792
+raw/color/Tomato___Early_blight/a40e0118-57f7-4a3c-92f5-07e968449dd0___RS_Erly.B 9536.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.5766410231590271
+raw/color/Tomato___Bacterial_spot/e7c136fd-9f65-428c-8d94-b74bde9e19c2___GCREC_Bact.Sp 3829.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.5760435461997986
+raw/color/Tomato___Late_blight/0003faa8-4b27-4c65-bf42-6d9e352ca1a5___RS_Late.B 4946.JPG,Tomato___Late_blight,Potato___Late_blight,0.5748292207717896
+raw/color/Tomato___Early_blight/1e671658-3463-4a38-8b6a-e2867aeeda10___RS_Erly.B 6359.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.5737047791481018
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/7f861a7a-5d4b-40e7-8d5f-0df63c08706c___YLCV_GCREC 1991.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.5732307434082031
+raw/color/Tomato___Early_blight/dc5fc62b-20c7-441b-bd70-aa24790302eb___RS_Erly.B 9510.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.5727756023406982
+raw/color/Tomato___healthy/3e4cc1b0-e071-4b9e-a944-21de55b99fc3___RS_HL 0292.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.5711027383804321
+raw/color/Tomato___Late_blight/45fefdc6-a9a7-4955-8066-146efe1c8a1c___GHLB_PS Leaf 27 Day 9.jpg,Tomato___Late_blight,Tomato___healthy,0.5708634853363037
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/0a01cc10-3892-4311-9c48-0ac6ab3c7c43___RS_GLSp 9352.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.5687105655670166
+raw/color/Tomato___Early_blight/bc351ae2-a270-4e17-aff9-b1f559f665f3___RS_Erly.B 7634.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.5675024390220642
+raw/color/Tomato___Early_blight/76b0d46d-8e2b-463b-8cba-eaeee6dc1851___RS_Erly.B 9527.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.5667095184326172
+raw/color/Tomato___Late_blight/1c8bf271-8455-42f5-8e9f-8a92418116f9___GHLB2 Leaf 9066.JPG,Tomato___Late_blight,Tomato___healthy,0.565071702003479
+raw/color/Tomato___Late_blight/43018540-7022-4fcd-a240-e5f861914bbd___GHLB2 Leaf 84.5.JPG,Tomato___Late_blight,Tomato___Bacterial_spot,0.560519814491272
+raw/color/Potato___Late_blight/b9939f3e-c71c-4653-acff-109a8266dddf___RS_LB 2787.JPG,Potato___Late_blight,Tomato___Late_blight,0.5559554100036621
+raw/color/Potato___Late_blight/32e6ace8-7ca9-4f95-a313-6747d321e8da___RS_LB 4698.JPG,Potato___Late_blight,Potato___Early_blight,0.5531066656112671
+raw/color/Potato___Late_blight/b65fddcf-cc40-4632-a0c4-70fff2f68009___RS_LB 4481.JPG,Potato___Late_blight,Tomato___Late_blight,0.5525709390640259
+raw/color/Potato___Early_blight/cf3169aa-b842-46ed-bb1a-3e02b6858c86___RS_Early.B 7566.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.5482546091079712
+raw/color/Tomato___Bacterial_spot/b7c4e0c0-a388-44e8-9c5c-d2db995557ab___GCREC_Bact.Sp 3667.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.5475195050239563
+raw/color/Tomato___healthy/c978eccc-99c6-45d0-879c-713167f863f4___RS_HL 9888.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.5469735264778137
+raw/color/Tomato___Late_blight/d7052146-5be7-4d3d-a2a7-32d4277c26a2___GHLB2ES Leaf 141.JPG,Tomato___Late_blight,Tomato___healthy,0.5467644333839417
+raw/color/Potato___Early_blight/d91d88d1-89d4-4017-b0f0-9e875bedfcab___RS_Early.B 7201.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.5466277599334717
+raw/color/Tomato___Early_blight/dc4cc3e3-0181-48e9-93a2-7c019df0e04b___RS_Erly.B 9513.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.5443367958068848
+raw/color/Tomato___Early_blight/99cfe9bb-77a1-4bd6-9c48-58fffac2a133___RS_Erly.B 7387.JPG,Tomato___Early_blight,Tomato___Late_blight,0.5398114323616028
+raw/color/Tomato___Leaf_Mold/8c12b984-d1be-4c9c-9fd8-cd032434f543___Crnl_L.Mold 8911.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.5377215147018433
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/26308383-47d1-4bff-b79a-adebe7aeddc3___UF.GRC_YLCV_Lab 08535.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.5355526208877563
+raw/color/Tomato___Early_blight/fbc07887-0306-4f85-9de9-ebb68a87753a___RS_Erly.B 7456.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.5355342030525208
+raw/color/Potato___Late_blight/3f3bd8d4-82d4-456c-a3fc-068a63710d52___RS_LB 4971.JPG,Potato___Late_blight,Tomato___Septoria_leaf_spot,0.5318106412887573
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/9134190f-d2ea-4c0a-bb8e-7fb8e183133e___YLCV_GCREC 5408.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.5305328965187073
+raw/color/Potato___Late_blight/3f6db123-4a6e-4b8a-9b26-954ccf29cc3c___RS_LB 4695.JPG,Potato___Late_blight,Potato___Early_blight,0.5266823768615723
+raw/color/Tomato___Late_blight/cac3a565-799f-4b66-a575-5ad6ff356d37___GHLB_PS Leaf 2.3 Day 8.jpg,Tomato___Late_blight,Potato___Early_blight,0.5265504121780396
+raw/color/Potato___Late_blight/f2676f08-798e-4291-8aa2-0655ca54cb07___RS_LB 4292.JPG,Potato___Late_blight,Tomato___Septoria_leaf_spot,0.5242605805397034
+raw/color/Tomato___Early_blight/3a7c19c6-a86d-4127-b00e-600cb0244ac4___RS_Erly.B 6415.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.5235522985458374
+raw/color/Tomato___Leaf_Mold/64a9cc36-cb5c-450d-9c5f-b89d3897e52c___Crnl_L.Mold 8637.JPG,Tomato___Leaf_Mold,Tomato___Late_blight,0.5223103165626526
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/43a5145b-57e9-4605-8ba3-1fb90f61d460___YLCV_NREC 0108.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.5220186114311218
+raw/color/Potato___Early_blight/e57ca76e-a4c3-40f2-a673-9f48b3b357ae___RS_Early.B 7539.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.5217800140380859
+raw/color/Tomato___Early_blight/023fe2d4-6e1d-40ce-99ae-85ba90f436ff___RS_Erly.B 6354.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.5196825861930847
+raw/color/Tomato___Bacterial_spot/6a7ed25b-d34f-4f33-84ab-56efcd5eed15___GCREC_Bact.Sp 3830.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.5159138441085815
+raw/color/Corn_(maize)___Northern_Leaf_Blight/42e5960b-f56e-430d-b729-e48a543a136f___RS_NLB 4072.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.513429582118988
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/b35100b0-1722-439f-a6fd-ab3c41596df9___RS_GLSp 9346.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.5132533311843872
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/e6205580-80a5-45db-85d0-a7da5ad62724___UF.GRC_YLCV_Lab 08531.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.5115988254547119
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/de190354-bc33-4963-9d8f-2dacc4d59f9e___UF.GRC_YLCV_Lab 02259.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.511204719543457
+raw/color/Tomato___Bacterial_spot/90fa8cf2-fc80-4944-9484-7cd6bb6cc1da___GCREC_Bact.Sp 5767.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.5084946751594543
+raw/color/Tomato___Early_blight/d452210c-ee07-4a6e-a0e0-15676dafacb1___RS_Erly.B 7419.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.5084080696105957
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/712b7d19-6c08-4f81-84f9-ec66e39f0de3___UF.GRC_YLCV_Lab 03073.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.5081809163093567
+raw/color/Tomato___Early_blight/d0b75b16-bdf9-4e9d-bac9-47bf98c6258a___RS_Erly.B 6416.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.5061546564102173
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/5fee1f4a-3bcb-4d04-910b-1749ee96bfd1___YLCV_GCREC 2724.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.5046790242195129
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/7ff116fc-5095-4377-bcf1-b173f05c9e7b___RS_GLSp 7323.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.5026569962501526
+raw/color/Potato___Early_blight/0e6b9e09-2bcd-41e0-b001-b80a33a8a78b___RS_Early.B 8694.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.5014770030975342
+raw/color/Tomato___Tomato_mosaic_virus/f90809d6-8b8d-4a7d-81df-c0d708ed9bb4___PSU_CG 2176.JPG,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.4996307790279388
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/842e00fa-5cca-46af-80d7-6f0f08cee412___UF.GRC_YLCV_Lab 08557.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Septoria_leaf_spot,0.4979396462440491
+raw/color/Tomato___Bacterial_spot/7ce15eb0-95ec-4196-a8c0-efa2905523a5___GCREC_Bact.Sp 3193.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.4973219633102417
+raw/color/Tomato___Early_blight/9eec6625-b337-403b-b93c-e809f4e0b8c4___RS_Erly.B 7681.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.4957280457019806
+raw/color/Tomato___Early_blight/b7b39e7d-16ca-4b55-9b3a-9bd68b746055___RS_Erly.B 7386.JPG,Tomato___Early_blight,Tomato___Late_blight,0.4943204522132873
+raw/color/Tomato___Early_blight/6a6f1594-62fa-487a-a51f-38b86e7483cf___RS_Erly.B 6360.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.4915662705898285
+raw/color/Tomato___Leaf_Mold/4ff6a1de-00e2-401b-b6c2-e523289a9228___Crnl_L.Mold 6715.JPG,Tomato___Leaf_Mold,Tomato___Septoria_leaf_spot,0.4864163994789123
+raw/color/Tomato___healthy/9299f3e8-15ee-4cf2-997a-058bb19900a5___RS_HL 9781.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.4845120012760162
+raw/color/Tomato___Bacterial_spot/ef201af2-bb22-4c9f-bbdd-d6258f215cf6___UF.GRC_BS_Lab Leaf 1112.JPG,Tomato___Bacterial_spot,Tomato___Late_blight,0.4832710325717926
+raw/color/Tomato___Leaf_Mold/5c58dd13-93e0-4e77-b653-ba1f6833a67e___Crnl_L.Mold 8712.JPG,Tomato___Leaf_Mold,Tomato___Tomato_mosaic_virus,0.482496440410614
+raw/color/Tomato___Late_blight/d886ffed-a35b-4954-9066-b708c34fc998___GHLB2 Leaf 82.1.JPG,Tomato___Late_blight,Tomato___Bacterial_spot,0.482193261384964
+raw/color/Tomato___Bacterial_spot/f16c8cc2-693b-4050-bbf6-686973becdad___GCREC_Bact.Sp 3780.JPG,Tomato___Bacterial_spot,Tomato___Tomato_mosaic_virus,0.480652779340744
+raw/color/Tomato___Late_blight/d0badc95-d04c-457b-8db8-aa6e198f4bd6___GHLB Leaf 10 Day 6.jpeg,Tomato___Late_blight,Tomato___Bacterial_spot,0.4748362898826599
+raw/color/Tomato___healthy/19e31197-5f6d-4925-975c-884bd4a94bfe___RS_HL 0291.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.472922533750534
+raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/302d1d00-fe10-4ec1-878c-5ac721c6ec44___RS_GLSp 9356.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Common_rust_,0.4714312553405761
+raw/color/Tomato___Bacterial_spot/470dc5c1-47be-4468-ab17-e378715807e2___GCREC_Bact.Sp 3697.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.4697368741035461
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/ec2925d5-3189-4fff-bb9b-6fc1e9906df3___UF.GRC_YLCV_Lab 08492.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Septoria_leaf_spot,0.4683704376220703
+raw/color/Tomato___Early_blight/762585ed-e09c-43c8-8297-8b6ef503ecb0___RS_Erly.B 7420.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.462127149105072
+raw/color/Tomato___Late_blight/09e2fe63-c535-4986-a697-ed275752dc75___GHLB2 Leaf 9030.JPG,Tomato___Late_blight,Tomato___healthy,0.4617974460124969
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/a27532e0-f5fe-489f-85a5-b48d53f14cb8___UF.GRC_YLCV_Lab 02451.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.4591485857963562
+raw/color/Tomato___healthy/e47d2178-aaf3-438b-bcce-2fcb6efd833b___RS_HL 9924.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.4589000344276428
+raw/color/Tomato___Leaf_Mold/d76eb906-9957-4572-bf7f-60936f30f8f3___Crnl_L.Mold 8640.JPG,Tomato___Leaf_Mold,Tomato___Late_blight,0.4581382870674133
+raw/color/Tomato___healthy/b923ed54-63ad-49f8-8881-ebd654c5821c___RS_HL 0359.JPG,Tomato___healthy,Tomato___Septoria_leaf_spot,0.4533035159111023
+raw/color/Tomato___Early_blight/04ddbde3-d33c-42bf-b849-dad24d64fd6f___RS_Erly.B 7664.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.4516974091529846
+raw/color/Tomato___Early_blight/3069555f-45e9-4208-bc5e-015ce47e34e2___RS_Erly.B 7663.JPG,Tomato___Early_blight,Tomato___Late_blight,0.4342570602893829
+raw/color/Tomato___Late_blight/8c428644-bfe0-4f8c-944a-a8de1f318602___GHLB2 Leaf 8705.JPG,Tomato___Late_blight,Tomato___Bacterial_spot,0.4339913427829742
+raw/color/Tomato___Leaf_Mold/cc42f7f9-ecbf-4adf-b1df-1307218aac13___Crnl_L.Mold 8710.JPG,Tomato___Leaf_Mold,Tomato___Tomato_mosaic_virus,0.4333265721797943
+raw/color/Tomato___Early_blight/e7d248e4-a5e5-431f-9061-6383c14d8526___RS_Erly.B 7426.JPG,Tomato___Early_blight,Potato___Late_blight,0.4330022633075714
+raw/color/Potato___Late_blight/1562e8f9-f2d1-43b3-8deb-6b1687bd20dc___RS_LB 2726.JPG,Potato___Late_blight,Potato___Early_blight,0.4298082590103149
+raw/color/Tomato___Late_blight/909832a0-b9f8-4624-894f-16b200489acb___GHLB2 Leaf 161.JPG,Tomato___Late_blight,Tomato___healthy,0.4294591248035431
+raw/color/Tomato___Early_blight/a1d275d1-5405-4829-9328-4225ffe69506___RS_Erly.B 7515.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.4288279116153717
+raw/color/Tomato___Bacterial_spot/3d41d2d9-7014-4409-a953-21227ef9d8e1___GCREC_Bact.Sp 3699.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.428442507982254
+raw/color/Tomato___Early_blight/533debcd-c993-4c11-8515-9ec280cdc023___RS_Erly.B 7389.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.4269766211509704
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/35b953f7-9a61-4295-8191-c43837dbe99e___YLCV_NREC 0063.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.4192654490470886
+raw/color/Tomato___Early_blight/4e3c2c95-69ca-41d4-9b08-4e0bb7f425eb___RS_Erly.B 7469.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.416764348745346
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/c987ee2a-8b0f-43a8-adf9-31d270dd83fd___UF.GRC_YLCV_Lab 08436.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Bacterial_spot,0.4116715788841247
+raw/color/Tomato___Late_blight/a6007dbc-3a2f-4c1e-9ec6-28d7d3a17f28___GHLB_PS Leaf 13 Day 8.jpg,Tomato___Late_blight,Potato___Early_blight,0.4115004539489746
+raw/color/Corn_(maize)___Northern_Leaf_Blight/ef51615e-208a-4af4-a392-29abe4c5d008___RS_NLB 4062 copy 2.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.407469779253006
+raw/color/Tomato___Early_blight/b857a91a-c6e2-4d47-a025-5a5c3254e0a2___RS_Erly.B 7662.JPG,Tomato___Early_blight,Tomato___Bacterial_spot,0.4040914177894592
+raw/color/Tomato___Early_blight/2ffcdf9e-9cf5-492e-80f8-6f80cd0be7cb___RS_Erly.B 7421.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.3985774517059326
+raw/color/Tomato___Late_blight/12125c80-42e3-4970-bb92-524262c337fa___GHLB_PS Leaf 8.1 Day 7.jpg,Tomato___Late_blight,Corn_(maize)___Common_rust_,0.3872285187244415
+raw/color/Potato___Late_blight/d992e6d3-25c9-4bbb-a806-8bc1455e5c40___RS_LB 4968.JPG,Potato___Late_blight,Potato___Early_blight,0.3735119998455047
+raw/color/Tomato___Early_blight/944646f0-3c8f-482b-8009-64d5fad8cdd7___RS_Erly.B 7468.JPG,Tomato___Early_blight,Potato___Late_blight,0.371804416179657
+raw/color/Tomato___Early_blight/16ce3799-ff03-4724-8c99-48a4243a6ff9___RS_Erly.B 9565.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.3550098538398742
+raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/4160f824-4741-40ff-ab59-bfa932e9fc6f___YLCV_GCREC 2280.JPG,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Tomato___Tomato_mosaic_virus,0.341872900724411
+raw/color/Tomato___Late_blight/aefc20fb-6226-4bb9-90e7-6619219ec15a___GHLB Leaf 23.2 Day 12.JPG,Tomato___Late_blight,Tomato___Bacterial_spot,0.3299382030963897
+raw/color/Tomato___Early_blight/0f03a09c-aa48-4d51-95e1-752c466c3742___RS_Erly.B 6413.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.3281922936439514
+raw/color/Tomato___Late_blight/f4c2eabd-d29b-44ac-bda7-46d4b07fe799___RS_Late.B 4852.JPG,Tomato___Late_blight,Tomato___Septoria_leaf_spot,0.3069103360176086
+raw/color/Potato___Late_blight/7460b5a9-4356-40b3-acf6-e61601a63b62___RS_LB 4965.JPG,Potato___Late_blight,Tomato___Septoria_leaf_spot,0.3068151772022247
+raw/color/Tomato___Early_blight/f51330a5-e187-434f-add0-bd89f488eeee___RS_Erly.B 7699.JPG,Tomato___Early_blight,Tomato___healthy,0.3063721358776092
+raw/color/Tomato___Early_blight/16d79bd2-5c70-4e6b-a52a-0c578b501d04___RS_Erly.B 6446.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.300482302904129
+raw/color/Tomato___Early_blight/2e7b090e-4fc6-42f2-8bf6-3f84b32712e5___RS_Erly.B 7470.JPG,Tomato___Early_blight,Tomato___Septoria_leaf_spot,0.2846090793609619
+raw/color/Tomato___Late_blight/1e0adf6c-906f-4e8f-bfea-cdebf491f3bb___GHLB2 Leaf 8572.JPG,Tomato___Late_blight,Tomato___Bacterial_spot,0.2735954821109772

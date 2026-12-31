@@ -1,0 +1,1 @@
+{"arch": "efficientnet_b0", "graine": 2, "minutes": 15.689945240815481, "f1_val": 0.992268839220833, "f1_labo": 0.9920267423997414, "f1_reel": 0.18040344622697563, "taille_mo": 16.410153, "parametres_m": 4.026763, "ms_par_image_cpu": 37.7501646677653}

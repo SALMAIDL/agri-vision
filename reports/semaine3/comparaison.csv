@@ -1,0 +1,5 @@
+Modele,F1 labo,F1 val. reelle,F1 reel,IC 95 %,Exactitude reelle,Ecart,Gain,IC du gain
+Actuel,0.9906,0.2359,0.1674,0.120 a 0.213,0.2419,0.8232,0.0,-
+A : augmentation forte,0.9879,0.2701,0.2446,0.178 a 0.304,0.3145,0.7434,0.0772,+0.022 a +0.132
+B : vraies photos,0.8577,0.5781,0.5756,0.490 a 0.648,0.6048,0.2821,0.4082,+0.330 a +0.487
+C : A puis vraies photos,0.8555,0.5461,0.5687,0.479 a 0.637,0.5887,0.2869,0.4013,+0.322 a +0.474
