@@ -3,9 +3,10 @@ from pathlib import Path
 import pandas as pd
 
 root = Path("PlantVillage-Dataset")
+classes = set(pd.read_csv("data_files/splits.csv").label)   # les 15 classes du projet
 rows = []
 for d in sorted((root / "raw/color").iterdir()):
-    if d.name.split("___")[0] not in ("Tomato", "Potato", "Corn_(maize)", "Grape"):
+    if d.name not in classes:
         continue
     for i, p in enumerate(sorted(d.iterdir())[:7]):
         split = "train" if i < 5 else ("val" if i == 5 else "test")

@@ -1,0 +1,4 @@
+# tout ignorer sauf ce dont l image a besoin
+*
+!api
+!model_B.pt
