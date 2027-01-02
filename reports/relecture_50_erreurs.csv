@@ -1,0 +1,51 @@
+path,y_true,y_pred,confidence,verdict,difficultes,remarque,nom_fichier_evoque
+PlantDoc-Dataset/test/Corn Gray leaf spot/IMG_42231.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Early_blight,0.519,erreur_modele,eclairage;plusieurs_feuilles;fond_charge,,
+PlantDoc-Dataset/test/Corn rust leaf/5496239405_d95bdb97d1_z.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.385,erreur_modele,,,
+PlantDoc-Dataset/test/Corn rust leaf/12-19striprustJIM.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.909,erreur_modele,,,stripe rust
+PlantDoc-Dataset/test/Corn rust leaf/0796.47southrust.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.379,erreur_modele,gros_plan,,southern rust
+PlantDoc-Dataset/test/Corn rust leaf/2256-body-1501555581-1.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.447,erreur_modele,eclairage;gros_plan,,
+PlantDoc-Dataset/test/Corn rust leaf/0796.52srusttelia.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.718,etiquette_douteuse,gros_plan,,southern rust (probable)
+PlantDoc-Dataset/test/Corn rust leaf/0796.40comrust.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.968,erreur_modele,eclairage;gros_plan,,
+PlantDoc-Dataset/test/Corn rust leaf/1355.50commonrust.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.985,erreur_modele,eclairage,,
+PlantDoc-Dataset/test/Corn leaf blight/2013Corn_GrayLeafSpot_0815_0003.JPG.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.953,erreur_modele,fond_charge,,gray leaf spot
+PlantDoc-Dataset/test/Corn leaf blight/1321189.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.999,etiquette_douteuse,,,
+PlantDoc-Dataset/test/Corn leaf blight/07c.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.998,erreur_modele,eclairage,,
+PlantDoc-Dataset/test/Corn leaf blight/Corn-SCLB-2017-1.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.98,erreur_modele,fond_charge,,southern corn leaf blight
+PlantDoc-Dataset/test/grape leaf/grapevine-leaf-7466071.jpg,Grape___healthy,Grape___Black_rot,0.791,erreur_modele,texte,,
+PlantDoc-Dataset/test/Potato leaf early blight/potatobd001.jpg,Potato___Early_blight,Potato___Late_blight,0.548,etiquette_douteuse,flou,,
+PlantDoc-Dataset/test/Potato leaf early blight/earlyblightpotato.jpg,Potato___Early_blight,Tomato___Late_blight,0.747,erreur_modele,,,
+PlantDoc-Dataset/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,Potato___Late_blight,Tomato___Septoria_leaf_spot,0.988,erreur_modele,texte,,
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/Tomato%2BBacterial%2BSpot%2Bon%2BLeaves.jpg,Tomato___Bacterial_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.465,erreur_modele,plusieurs_feuilles;fond_charge,,
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/Tom_Bact3.jpg,Tomato___Bacterial_spot,Corn_(maize)___Common_rust_,0.911,erreur_modele,plusieurs_feuilles,,
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/tomato_bacterial-speck_01_zoom.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.517,erreur_modele,,,bacterial speck
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.5,etiquette_douteuse,plusieurs_feuilles,,canker
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/Bacterial_spots563.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.959,erreur_modele,plusieurs_feuilles,,
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/Tom_Bact7.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.993,etiquette_douteuse,,,
+PlantDoc-Dataset/test/Tomato Early blight leaf/dscn3175.jpg,Tomato___Early_blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.973,erreur_modele,plusieurs_feuilles,,
+PlantDoc-Dataset/test/Tomato Early blight leaf/bugs-and-blight-061.jpg,Tomato___Early_blight,Grape___Black_rot,0.842,erreur_modele,flou;fond_charge,,
+PlantDoc-Dataset/test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg,Tomato___Early_blight,Grape___Black_rot,0.933,erreur_modele,plusieurs_feuilles,,
+PlantDoc-Dataset/test/Tomato Early blight leaf/earlyblight21_.jpg,Tomato___Early_blight,Tomato___Late_blight,0.966,erreur_modele,plusieurs_feuilles,,
+PlantDoc-Dataset/test/Tomato leaf late blight/18c.jpg,Tomato___Late_blight,Potato___Early_blight,0.698,erreur_modele,,,
+PlantDoc-Dataset/test/Tomato mold leaf/black_leaf_mold_in_zina_tina.jpg,Tomato___Leaf_Mold,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.602,erreur_modele,plusieurs_feuilles;fond_charge,,black leaf mold
+PlantDoc-Dataset/test/Tomato mold leaf/fungus-univ-of-minnesoeta.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,0.996,erreur_modele,plusieurs_feuilles,,
+PlantDoc-Dataset/test/Tomato mold leaf/dscn6689.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.952,erreur_modele,flou;fond_charge,,
+PlantDoc-Dataset/test/Tomato mold leaf/50%20Leafmold%20Top.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.988,erreur_modele,,,
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,Tomato___Septoria_leaf_spot,Grape___Black_rot,0.752,erreur_modele,flou;fond_charge,,
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/6134794031202304.jpeg.jpg,Tomato___Septoria_leaf_spot,Grape___Black_rot,0.752,erreur_modele,plusieurs_feuilles;fond_charge,,
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/7-17-Photo3_Septoria-MARY.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.489,erreur_modele,plusieurs_feuilles,,
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.969,erreur_modele,plusieurs_feuilles;fond_charge,,
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/RARZ4.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.948,erreur_modele,plusieurs_feuilles;fond_charge,,
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/2STEM.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.861,erreur_modele,,,
+PlantDoc-Dataset/test/Tomato leaf yellow virus/glyphosate.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.411,erreur_modele,plusieurs_feuilles;fond_charge;gros_plan,,glyphosate (herbicide)
+PlantDoc-Dataset/test/Tomato leaf yellow virus/8226402877_9abf151b5b_b.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.443,erreur_modele,plusieurs_feuilles,,
+PlantDoc-Dataset/test/Tomato leaf yellow virus/11-40580_5.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.355,erreur_modele,plusieurs_feuilles,,
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/everystockphoto-21099455-l.jpg,Tomato___Tomato_mosaic_virus,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.713,erreur_modele,,,
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/tomato_virus_04_zoom.jpg,Tomato___Tomato_mosaic_virus,Tomato___Early_blight,0.96,erreur_modele,fond_charge,,
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/ill-tomato-of-tomato-mosaic-virus-DBE17N.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.535,erreur_modele,plusieurs_feuilles;fond_charge,,
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/tmv-tomato-9.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.976,erreur_modele,,,
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/D%29AlfMov.jpg,Tomato___Tomato_mosaic_virus,Tomato___Leaf_Mold,0.831,erreur_modele,,,alfalfa mosaic virus (probable)
+PlantDoc-Dataset/test/Tomato leaf/Tomato59.JPG.jpg,Tomato___healthy,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.639,erreur_modele,plusieurs_feuilles,,
+PlantDoc-Dataset/test/Tomato leaf/1684.jpg,Tomato___healthy,Tomato___Late_blight,0.544,erreur_modele,,,
+PlantDoc-Dataset/test/Tomato leaf/IMG_1246.jpg,Tomato___healthy,Tomato___Late_blight,0.776,erreur_modele,,,
+PlantDoc-Dataset/test/Tomato leaf/main-qimg-d9c2a93f60568485c989670d9bbf703b.jpg,Tomato___healthy,Tomato___Late_blight,0.918,erreur_modele,,,
+PlantDoc-Dataset/test/Tomato leaf/DSCN1015.JPG.jpg,Tomato___healthy,Tomato___Late_blight,0.995,erreur_modele,,,

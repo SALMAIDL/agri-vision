@@ -1,0 +1,125 @@
+path,y_true,y_pred,confidence
+PlantDoc-Dataset/test/Tomato leaf/1684.jpg,Tomato___healthy,Tomato___Late_blight,0.5442166328430176
+PlantDoc-Dataset/test/Tomato leaf/2013-08-20-06.jpg,Tomato___healthy,Tomato___Early_blight,0.584226131439209
+PlantDoc-Dataset/test/Tomato leaf/90e2c0.jpg,Tomato___healthy,Tomato___Early_blight,0.8308050036430359
+PlantDoc-Dataset/test/Tomato leaf/DSCN1015.JPG.jpg,Tomato___healthy,Tomato___Late_blight,0.9946601986885071
+PlantDoc-Dataset/test/Tomato leaf/IMG_1246.jpg,Tomato___healthy,Tomato___Late_blight,0.7763177156448364
+PlantDoc-Dataset/test/Tomato leaf/Tomato59.JPG.jpg,Tomato___healthy,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6387544870376587
+PlantDoc-Dataset/test/Tomato leaf/Tomato_leaf.jpg,Tomato___healthy,Tomato___Late_blight,0.3991246223449707
+PlantDoc-Dataset/test/Tomato leaf/main-qimg-d9c2a93f60568485c989670d9bbf703b.jpg,Tomato___healthy,Tomato___Late_blight,0.9177199006080627
+PlantDoc-Dataset/test/Tomato Early blight leaf/100983448.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9975641965866089
+PlantDoc-Dataset/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,Tomato___Early_blight,Grape___Black_rot,0.928486168384552
+PlantDoc-Dataset/test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg,Tomato___Early_blight,Grape___Black_rot,0.9334970712661743
+PlantDoc-Dataset/test/Tomato Early blight leaf/bugs-and-blight-061.jpg,Tomato___Early_blight,Grape___Black_rot,0.8422146439552307
+PlantDoc-Dataset/test/Tomato Early blight leaf/dscn3175.jpg,Tomato___Early_blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9733709096908569
+PlantDoc-Dataset/test/Tomato Early blight leaf/early_blight1-150x150.jpg,Tomato___Early_blight,Tomato___Early_blight,0.6026959419250488
+PlantDoc-Dataset/test/Tomato Early blight leaf/earlyblight21_.jpg,Tomato___Early_blight,Tomato___Late_blight,0.9658655524253845
+PlantDoc-Dataset/test/Tomato Early blight leaf/tomato_early-blight_01_zoom.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9625367522239685
+PlantDoc-Dataset/test/Tomato leaf late blight/110822-206-Tomato-blight.jpg,Tomato___Late_blight,Tomato___Late_blight,0.995617151260376
+PlantDoc-Dataset/test/Tomato leaf late blight/18c.jpg,Tomato___Late_blight,Potato___Early_blight,0.6981559991836548
+PlantDoc-Dataset/test/Tomato leaf late blight/636368370164094909-late-blight-15-.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9962467551231384
+PlantDoc-Dataset/test/Tomato leaf late blight/70.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9493458867073059
+PlantDoc-Dataset/test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9970079064369202
+PlantDoc-Dataset/test/Tomato leaf late blight/IMG_5808.jpg,Tomato___Late_blight,Tomato___Late_blight,0.8927212357521057
+PlantDoc-Dataset/test/Tomato leaf late blight/LateBlt09_06.jpg,Tomato___Late_blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7467477321624756
+PlantDoc-Dataset/test/Tomato leaf late blight/dsc_8148cs.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9710484743118286
+PlantDoc-Dataset/test/Tomato leaf late blight/image.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9890154004096985
+PlantDoc-Dataset/test/Tomato leaf late blight/late_blight_tomato_leaf_spore1x1200.jpg,Tomato___Late_blight,Tomato___Late_blight,0.981508195400238
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/07.17.18-Common_Tomato_Diseases_Canker-258x300.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.49950000643730164
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/Bacterial_spots563.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.9592389464378357
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/Tom_Bact3.jpg,Tomato___Bacterial_spot,Corn_(maize)___Common_rust_,0.9107047319412231
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/Tom_Bact7.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.9934640526771545
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/Tomato%2BBacterial%2BSpot%2Bon%2BLeaves.jpg,Tomato___Bacterial_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.4646386206150055
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/bact-spot-fig-1.jpg,Tomato___Bacterial_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6988994479179382
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/tomato_V8.jpg,Tomato___Bacterial_spot,Tomato___Late_blight,0.8859243988990784
+PlantDoc-Dataset/test/Tomato leaf bacterial spot/tomato_bacterial-speck_01_zoom.jpg,Tomato___Bacterial_spot,Tomato___Early_blight,0.5171535015106201
+PlantDoc-Dataset/test/Tomato mold leaf/49%20Leafmold%20Bottom.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.9852316379547119
+PlantDoc-Dataset/test/Tomato mold leaf/50%20Leafmold%20Top.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.9881523251533508
+PlantDoc-Dataset/test/Tomato mold leaf/black_leaf_mold_in_zina_tina.jpg,Tomato___Leaf_Mold,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.6020444631576538
+PlantDoc-Dataset/test/Tomato mold leaf/dscn6689.jpg,Tomato___Leaf_Mold,Tomato___Late_blight,0.9516257047653198
+PlantDoc-Dataset/test/Tomato mold leaf/fungus-univ-of-minnesoeta.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,0.9961724877357483
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/2STEM.jpg,Tomato___Septoria_leaf_spot,Tomato___Late_blight,0.8607468605041504
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/2septoria-tomato.jpg,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,0.8676730394363403
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/55830b60a7cf2.image.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.946216881275177
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/6134794031202304.jpeg.jpg,Tomato___Septoria_leaf_spot,Grape___Black_rot,0.7519257664680481
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/636227737977191231-septoria-leaf-spot-VT.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.9693435430526733
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/6447731_orig.jpg,Tomato___Septoria_leaf_spot,Grape___Black_rot,0.7798616886138916
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/7-17-Photo3_Septoria-MARY.jpg,Tomato___Septoria_leaf_spot,Potato___Early_blight,0.4893857538700104
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/RARZ4.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.9477896094322205
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/early-blight-septoria-ls-fig-3.jpg,Tomato___Septoria_leaf_spot,Grape___Black_rot,0.7516617178916931
+PlantDoc-Dataset/test/Tomato Septoria leaf spot/sept4disease-019.jpg,Tomato___Septoria_leaf_spot,Tomato___Early_blight,0.8149109482765198
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/9511.img.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.7764044404029846
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/D%29AlfMov.jpg,Tomato___Tomato_mosaic_virus,Tomato___Leaf_Mold,0.8313500285148621
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/everystockphoto-21099455-l.jpg,Tomato___Tomato_mosaic_virus,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7134895324707031
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/ill-tomato-of-tomato-mosaic-virus-DBE17N.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.5351817607879639
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/tmv-tomato-34.jpg,Tomato___Tomato_mosaic_virus,Tomato___Early_blight,0.3838779330253601
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/tmv-tomato-9.jpg,Tomato___Tomato_mosaic_virus,Tomato___Late_blight,0.9758057594299316
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/toma_TMV.jpg,Tomato___Tomato_mosaic_virus,Corn_(maize)___Common_rust_,0.4380524456501007
+PlantDoc-Dataset/test/Tomato leaf mosaic virus/tomato_virus_04_zoom.jpg,Tomato___Tomato_mosaic_virus,Tomato___Early_blight,0.9595800042152405
+PlantDoc-Dataset/test/Tomato leaf yellow virus/11-40580_5.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.355444073677063
+PlantDoc-Dataset/test/Tomato leaf yellow virus/17fc47.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Grape___Black_rot,0.9927471280097961
+PlantDoc-Dataset/test/Tomato leaf yellow virus/8226402877_9abf151b5b_b.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.44268059730529785
+PlantDoc-Dataset/test/Tomato leaf yellow virus/fwa2013313115151.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.2771748900413513
+PlantDoc-Dataset/test/Tomato leaf yellow virus/glyphosate.jpg,Tomato___Tomato_Yellow_Leaf_Curl_Virus,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.4107663631439209
+PlantDoc-Dataset/test/Potato leaf early blight/3023.jpg,Potato___Early_blight,Grape___Black_rot,0.8997815251350403
+PlantDoc-Dataset/test/Potato leaf early blight/backus-056-potato-blight.jpg,Potato___Early_blight,Tomato___Late_blight,0.9585016369819641
+PlantDoc-Dataset/test/Potato leaf early blight/early-blight-alternaria-alternata-leaf-spotting-on-potato-leaf-X91XJE.jpg,Potato___Early_blight,Potato___Early_blight,0.9938532114028931
+PlantDoc-Dataset/test/Potato leaf early blight/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-AXK6AY.jpg,Potato___Early_blight,Tomato___Early_blight,0.6919368505477905
+PlantDoc-Dataset/test/Potato leaf early blight/earlyblightpotato.jpg,Potato___Early_blight,Tomato___Late_blight,0.7468879818916321
+PlantDoc-Dataset/test/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-BMMRXC.jpg,Potato___Early_blight,Potato___Late_blight,0.7883184552192688
+PlantDoc-Dataset/test/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesion-on-a-potato-leaf-a1w1em.jpg,Potato___Early_blight,Potato___Early_blight,0.7233300805091858
+PlantDoc-Dataset/test/Potato leaf early blight/potatobd001.jpg,Potato___Early_blight,Potato___Late_blight,0.5482680201530457
+PlantDoc-Dataset/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,Potato___Late_blight,Potato___Early_blight,0.9854027032852173
+PlantDoc-Dataset/test/Potato leaf late blight/20090710-lateblight.jpg,Potato___Late_blight,Tomato___Late_blight,0.927613377571106
+PlantDoc-Dataset/test/Potato leaf late blight/2540_600.jpg,Potato___Late_blight,Tomato___Late_blight,0.664316713809967
+PlantDoc-Dataset/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,Potato___Late_blight,Tomato___Late_blight,0.9999104738235474
+PlantDoc-Dataset/test/Potato leaf late blight/B2750109-Late_blight_on_a_potato_plant-SPL.jpg,Potato___Late_blight,Tomato___Late_blight,0.80326247215271
+PlantDoc-Dataset/test/Potato leaf late blight/LateBlight04.jpg,Potato___Late_blight,Potato___Early_blight,0.3820829391479492
+PlantDoc-Dataset/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,Potato___Late_blight,Tomato___Septoria_leaf_spot,0.9884217381477356
+PlantDoc-Dataset/test/Potato leaf late blight/potato-late-blight.jpg,Potato___Late_blight,Tomato___Late_blight,0.9725571870803833
+PlantDoc-Dataset/test/Corn rust leaf/0796.39maizerust.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9120080471038818
+PlantDoc-Dataset/test/Corn rust leaf/0796.40comrust.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.9682913422584534
+PlantDoc-Dataset/test/Corn rust leaf/0796.47southrust.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.3794470429420471
+PlantDoc-Dataset/test/Corn rust leaf/0796.52srusttelia.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.7179871201515198
+PlantDoc-Dataset/test/Corn rust leaf/12-19striprustJIM.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9094984531402588
+PlantDoc-Dataset/test/Corn rust leaf/1355.50commonrust.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.9852240085601807
+PlantDoc-Dataset/test/Corn rust leaf/2256-body-1501555581-1.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.4472352862358093
+PlantDoc-Dataset/test/Corn rust leaf/393.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.7899110317230225
+PlantDoc-Dataset/test/Corn rust leaf/5496239405_d95bdb97d1_z.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.38530656695365906
+PlantDoc-Dataset/test/Corn rust leaf/80104747.jpg,Corn_(maize)___Common_rust_,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.7660301923751831
+PlantDoc-Dataset/test/Corn leaf blight/02c.jpg,Corn_(maize)___Northern_Leaf_Blight,Tomato___Late_blight,0.7021185755729675
+PlantDoc-Dataset/test/Corn leaf blight/0796.20graylssymt.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9981796741485596
+PlantDoc-Dataset/test/Corn leaf blight/07c.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9984610080718994
+PlantDoc-Dataset/test/Corn leaf blight/0c.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.999545156955719
+PlantDoc-Dataset/test/Corn leaf blight/1321189.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9991378784179688
+PlantDoc-Dataset/test/Corn leaf blight/160314_web.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.9983038902282715
+PlantDoc-Dataset/test/Corn leaf blight/2013Corn_GrayLeafSpot_0815_0003.JPG.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9534257650375366
+PlantDoc-Dataset/test/Corn leaf blight/2015070295153021.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.5100527405738831
+PlantDoc-Dataset/test/Corn leaf blight/Common%20Diseases%20Figure%201.JPG.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9385570287704468
+PlantDoc-Dataset/test/Corn leaf blight/Corn-SCLB-2017-1.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Common_rust_,0.9797989130020142
+PlantDoc-Dataset/test/Corn leaf blight/corn-disease-update-fig-3-gray-leaf-spot.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.986462414264679
+PlantDoc-Dataset/test/Corn leaf blight/corn-gray-leaf-spot-f4.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9999407529830933
+PlantDoc-Dataset/test/Corn Gray leaf spot/IMG_42231.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Tomato___Early_blight,0.5192356705665588
+PlantDoc-Dataset/test/Corn Gray leaf spot/rsz0803Figure6.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9978150129318237
+"PlantDoc-Dataset/test/Corn Gray leaf spot/show_picture.asp?id=aaaaaaaaaaogcqq&w2=420&h2=378&clip=center,420,378&meta=0.jpg",Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9960743188858032
+PlantDoc-Dataset/test/Corn Gray leaf spot/strom5.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9995399713516235
+PlantDoc-Dataset/test/grape leaf/0000.jpg,Grape___healthy,Grape___Black_rot,0.8402307033538818
+PlantDoc-Dataset/test/grape leaf/730-grape-leaf-2560x1600-nature-wallpaper.jpg,Grape___healthy,Grape___Black_rot,0.5458583235740662
+PlantDoc-Dataset/test/grape leaf/DSCN7317.JPG.jpg,Grape___healthy,Grape___Black_rot,0.9680201411247253
+PlantDoc-Dataset/test/grape leaf/P1130286.jpg,Grape___healthy,Tomato___Late_blight,0.9538527131080627
+PlantDoc-Dataset/test/grape leaf/depositphotos_3443387-stock-photo-the-green-grape-leaf-on.jpg,Grape___healthy,Grape___healthy,0.8497421145439148
+PlantDoc-Dataset/test/grape leaf/depositphotos_6898486-stock-photo-grape-leaves.jpg,Grape___healthy,Grape___healthy,0.37232428789138794
+PlantDoc-Dataset/test/grape leaf/grape-leaf-14309623.jpg,Grape___healthy,Grape___healthy,0.9938836097717285
+PlantDoc-Dataset/test/grape leaf/grape-leaf-picture-id119212425?k=6&m=119212425&s=612x612&w=0&h=8RZBWGcvXe4tAwhhvYZVFzWyRyiN5iTxKfWBpPT1FcU=.jpg,Grape___healthy,Grape___healthy,0.8430478572845459
+PlantDoc-Dataset/test/grape leaf/grapes-leaves.jpg,Grape___healthy,Tomato___Late_blight,0.8410141468048096
+PlantDoc-Dataset/test/grape leaf/grapevine-leaf-7466071.jpg,Grape___healthy,Grape___Black_rot,0.7913216948509216
+PlantDoc-Dataset/test/grape leaf/latest?cb=20100621160325.jpg,Grape___healthy,Grape___healthy,0.6192957162857056
+PlantDoc-Dataset/test/grape leaf/vitis-riparia-le-ahaines-b.jpg,Grape___healthy,Grape___Black_rot,0.9863168597221375
+PlantDoc-Dataset/test/grape leaf black rot/03gb.jpg,Grape___Black_rot,Tomato___Late_blight,0.946238100528717
+PlantDoc-Dataset/test/grape leaf black rot/35589125035_662dd5b258_b.jpg,Grape___Black_rot,Grape___Black_rot,0.965444028377533
+PlantDoc-Dataset/test/grape leaf black rot/5-29black-rot-chardRR.jpg,Grape___Black_rot,Grape___Black_rot,0.999976634979248
+PlantDoc-Dataset/test/grape leaf black rot/Black%20rot%20on%20foliage.jpg,Grape___Black_rot,Grape___Black_rot,0.9925009608268738
+PlantDoc-Dataset/test/grape leaf black rot/Black%20rot%20on%20foliage2.jpg,Grape___Black_rot,Grape___Black_rot,0.9846765398979187
+PlantDoc-Dataset/test/grape leaf black rot/brleaf2_zoom.jpg,Grape___Black_rot,Grape___Black_rot,0.9964331388473511
+PlantDoc-Dataset/test/grape leaf black rot/grape_F15a.jpg,Grape___Black_rot,Tomato___Septoria_leaf_spot,0.9742717146873474
+PlantDoc-Dataset/test/grape leaf black rot/piano%20gully%20spray%20seed%20damage%2006%20%289%29.JPG.jpg,Grape___Black_rot,Grape___Black_rot,0.9224420785903931

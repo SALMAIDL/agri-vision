@@ -1,0 +1,25 @@
+groupe,numero,path,y_true,y_pred,confidence,regarde
+labo_reussi,1,raw/color/Tomato___healthy/20249fbb-29c5-40fb-985e-5a0b9f0e67b1___RS_HL 0117.JPG,Tomato___healthy,Tomato___healthy,1.0,feuille
+labo_reussi,2,raw/color/Tomato___Early_blight/08615b7d-eca7-487e-a9ea-07842ecf81e8___RS_Erly.B 7543.JPG,Tomato___Early_blight,Tomato___Early_blight,1.0,lesion
+labo_reussi,3,raw/color/Tomato___Late_blight/0172b2ff-6f6f-43e1-9a63-ea4bb2bce450___GHLB_PS Leaf 17 Day 9.jpg,Tomato___Late_blight,Tomato___Late_blight,1.0,lesion
+labo_reussi,4,raw/color/Tomato___Bacterial_spot/19a19d0b-373f-497a-89bf-ea941ff5e12b___GCREC_Bact.Sp 3124.JPG,Tomato___Bacterial_spot,Tomato___Bacterial_spot,1.0,feuille
+labo_reussi,5,raw/color/Tomato___Leaf_Mold/053f0efc-038f-471b-9e7b-5b605d45fda4___Crnl_L.Mold 8982.JPG,Tomato___Leaf_Mold,Tomato___Leaf_Mold,1.0,lesion
+labo_reussi,6,raw/color/Tomato___Septoria_leaf_spot/0025c401-7785-49c5-8bef-780a8a0d3652___Matt.S_CG 2694.JPG,Tomato___Septoria_leaf_spot,Tomato___Septoria_leaf_spot,1.0,lesion
+labo_erreur,1,raw/color/Corn_(maize)___Northern_Leaf_Blight/e2faa2e3-433a-4ee3-9b64-8de4ad2947e1___RS_NLB 3795.JPG,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9995219707489014,feuille
+labo_erreur,2,raw/color/Tomato___Early_blight/b2b63d7c-d8f7-44ff-b53e-6214ddbed5d9___RS_Erly.B 9509.JPG,Tomato___Early_blight,Tomato___Late_blight,0.9988937973976136,lesion
+labo_erreur,3,raw/color/Tomato___Bacterial_spot/81e8620d-1331-48b7-8952-9a7ca2378faa___GCREC_Bact.Sp 3698.JPG,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.9872552156448364,feuille
+labo_erreur,4,raw/color/Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot/bbde9366-ec3c-4354-815b-5b95b6cdb676___RS_GLSp 4481.JPG,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.980970025062561,lesion
+labo_erreur,5,raw/color/Potato___Early_blight/d06681cc-3ed1-4af2-ae40-2597eaea3dd4___RS_Early.B 8691.JPG,Potato___Early_blight,Tomato___Septoria_leaf_spot,0.9777708649635316,lesion et fond
+labo_erreur,6,raw/color/Corn_(maize)___Common_rust_/RS_Rust 2626.JPG,Corn_(maize)___Common_rust_,Corn_(maize)___Northern_Leaf_Blight,0.8088248372077942,lesion
+reel_reussi,1,PlantDoc-Dataset/test/grape leaf black rot/5-29black-rot-chardRR.jpg,Grape___Black_rot,Grape___Black_rot,0.999976634979248,lesion
+reel_reussi,2,PlantDoc-Dataset/test/Corn leaf blight/0c.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Northern_Leaf_Blight,0.999545156955719,lesion
+reel_reussi,3,PlantDoc-Dataset/test/Corn Gray leaf spot/strom5.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9995399713516236,lesion et fond
+reel_reussi,4,PlantDoc-Dataset/test/Tomato Early blight leaf/100983448.jpg,Tomato___Early_blight,Tomato___Early_blight,0.9975641965866088,lesion et fond
+reel_reussi,5,PlantDoc-Dataset/test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg,Tomato___Late_blight,Tomato___Late_blight,0.9970079064369202,lesion
+reel_reussi,6,PlantDoc-Dataset/test/grape leaf/grape-leaf-14309623.jpg,Grape___healthy,Grape___healthy,0.9938836097717284,feuille
+reel_erreur,1,PlantDoc-Dataset/test/Corn leaf blight/corn-gray-leaf-spot-f4.jpg,Corn_(maize)___Northern_Leaf_Blight,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,0.9999407529830932,lesion
+reel_erreur,2,PlantDoc-Dataset/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,Potato___Late_blight,Tomato___Late_blight,0.9999104738235474,lesion
+reel_erreur,3,PlantDoc-Dataset/test/Corn Gray leaf spot/rsz0803Figure6.jpg,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,Corn_(maize)___Northern_Leaf_Blight,0.9978150129318236,lesion
+reel_erreur,4,PlantDoc-Dataset/test/Tomato mold leaf/fungus-univ-of-minnesoeta.jpg,Tomato___Leaf_Mold,Tomato___Early_blight,0.9961724877357484,lesion
+reel_erreur,5,PlantDoc-Dataset/test/Tomato leaf/DSCN1015.JPG.jpg,Tomato___healthy,Tomato___Late_blight,0.9946601986885072,feuille
+reel_erreur,6,PlantDoc-Dataset/test/Tomato leaf bacterial spot/Tom_Bact7.jpg,Tomato___Bacterial_spot,Tomato___Septoria_leaf_spot,0.9934640526771544,fond
