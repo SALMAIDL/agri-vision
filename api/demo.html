@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agri-vision</title>
+<style>
+*{box-sizing:border-box}body{font:17px/1.5 system-ui,sans-serif;margin:0;background:#f3f5ef;color:#1c2b1f}
+main{max-width:860px;margin:0 auto;padding:32px 20px}h1{margin:0 0 4px;font-size:30px}p{margin:0 0 20px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:28px}@media(max-width:680px){.g{grid-template-columns:1fr}}
+label{display:grid;place-items:center;min-height:300px;border:2px dashed #7d9a80;border-radius:10px;background:#fff;cursor:pointer;text-align:center;padding:12px}
+label:focus-within{outline:3px solid #2f6b3a}input{position:absolute;opacity:0;width:1px;height:1px}img{max-width:100%;max-height:380px;border-radius:6px}
+h2{font-size:24px;margin:0 0 6px;line-height:1.25}.barre{height:10px;background:#dbe3d8;border-radius:5px;margin:4px 0 14px}.barre div{height:100%;background:#2f6b3a;border-radius:5px}
+.l{display:flex;justify-content:space-between;gap:12px}.doute{color:#8a4b00}.note{font-size:15px;color:#4d5d50;margin-top:28px}
+</style></head><body><main><h1>Agri-vision</h1><p>Reconnaître une maladie à partir d'une photo de feuille : tomate, pomme de terre, maïs ou raisin.</p>
+<div class="g"><label><input type="file" accept="image/*" id="f"><span id="z">Choisir une photo de feuille</span></label><div id="r" aria-live="polite"><p>Le résultat s'affichera ici.</p></div></div>
+<p class="note">Aide à la décision, pas un diagnostic. Le modèle peut se tromper, même quand il paraît sûr. Il ne connaît que 15 classes et répondra aussi à une photo qui n'est pas une feuille.</p></main>
+<script>
+const N={"Tomato___healthy":"Tomate saine","Tomato___Early_blight":"Tomate : alternariose (early blight)","Tomato___Late_blight":"Tomate : mildiou (late blight)","Tomato___Bacterial_spot":"Tomate : tache bactérienne","Tomato___Leaf_Mold":"Tomate : cladosporiose (leaf mold)","Tomato___Septoria_leaf_spot":"Tomate : septoriose","Tomato___Tomato_mosaic_virus":"Tomate : virus de la mosaïque","Tomato___Tomato_Yellow_Leaf_Curl_Virus":"Tomate : virus de l'enroulement jaune","Potato___Early_blight":"Pomme de terre : alternariose (early blight)","Potato___Late_blight":"Pomme de terre : mildiou (late blight)","Corn_(maize)___Common_rust_":"Maïs : rouille commune","Corn_(maize)___Northern_Leaf_Blight":"Maïs : helminthosporiose (northern leaf blight)","Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot":"Maïs : cercosporiose (gray leaf spot)","Grape___healthy":"Raisin sain","Grape___Black_rot":"Raisin : pourriture noire (black rot)"};
+const r=document.getElementById("r"),el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e},pc=v=>Math.round(v*100)+" %";let n=0;
+document.getElementById("f").onchange=async e=>{const f=e.target.files[0];if(!f)return;const k=++n,im=el("img");im.alt="Photo choisie";im.src=URL.createObjectURL(f);document.getElementById("z").replaceChildren(im);r.replaceChildren(el("p","Analyse en cours..."));
+try{const d=new FormData();d.append("file",f);const q=await fetch("predict",{method:"POST",body:d});if(k!==n)return;if(!q.ok)throw Error(q.status==400?"Ce fichier n'est pas une image lisible.":"L'API a renvoyé une erreur.");const j=await q.json(),s=j.prediction!=="incertain";
+r.replaceChildren(el("h2",s?N[j.prediction]||j.prediction:"Incertain",s?"":"doute"),el("p",s?"Confiance du modèle : "+pc(j.probabilite):"Vérification humaine recommandée. Voici les pistes du modèle :"));
+for(const t of j.top3){const l=el("div","","l"),b=el("div","","barre"),i=el("div");l.append(el("span",N[t.classe]||t.classe),el("span",pc(t.probabilite)));i.style.width=t.probabilite*100+"%";b.append(i);r.append(l,b)}}
+catch(x){if(k===n)r.replaceChildren(el("p",x.message==="Failed to fetch"?"L'API ne répond pas.":x.message,"doute"))}};
+</script></body></html>
